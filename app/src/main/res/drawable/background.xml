@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center|bottom"
+    android:src="@drawable/agnihotra_new"
+    android:tileMode="disabled"></bitmap>

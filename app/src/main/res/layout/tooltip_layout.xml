@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <!-- Arrow Above Tooltip -->
+    <ImageView
+        android:id="@+id/arrow_down"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:src="@drawable/arrow_down" />
+
+    <!-- Tooltip Below the Arrow -->
+    <TextView
+        android:id="@+id/tooltip_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/tooltip_background"
+        android:padding="8dp"
+        android:text="Tooltip message"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+</LinearLayout>
+
+

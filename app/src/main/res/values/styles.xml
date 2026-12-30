@@ -1,0 +1,45 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+    <style name="HintTextAppearance" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">#757575</item> <!-- Customize color -->
+        <item name="android:paddingStart">15dp</item> <!-- Adjust start margin -->
+        <item name="android:layout_marginEnd">8dp</item> <!-- Adjust end margin -->
+        <item name="android:layout_marginTop">4dp</item> <!-- Adjust top margin -->
+    </style>
+
+    <!--<style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/circular_dialog_background</item>
+        <item name="android:layout_margin">16dp</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+    </style>-->
+    <style name="CustomAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@drawable/circular_dialog_background</item>
+        <item name="android:padding">3dp</item>
+        <!--  <item name="android:windowMinWidthMajor">70%</item>
+          <item name="android:windowMinWidthMinor">70%</ite m>-->
+        <item name="android:textColor">#000000</item>
+        <item name="buttonBarPositiveButtonStyle">@style/PositiveButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/NegativeButtonStyle</item>
+    </style>
+
+    <style name="PositiveButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/positiveButtonColor</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="NegativeButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/negativeButtonColor</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+</resources>
